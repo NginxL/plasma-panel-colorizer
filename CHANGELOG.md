@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.3.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.2.0...v8.3.0) (2026-12-06)
+
+
+### Features
+
+* increase margin limits ([#615](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/615)) ([b864bfa](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/b864bfacf7478749a62159299eadf5f0cf3964aa))
+
 ## [8.2.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.1.0...v8.2.0) (2026-11-25)
 
 
